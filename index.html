@@ -242,6 +242,17 @@ details,details:last-of-type{margin-top:2.6mm;padding:.5mm 5mm}#faq .lead{margin
 #prog .lead{font-size:12pt;margin-bottom:2mm}#prog h3{margin-top:5mm;padding-top:4mm}.week{gap:2mm;margin-top:3mm}.day,.week .day{padding:2mm 5mm}
 h3:has(+.cards){margin-top:0!important;padding-top:0!important}
 details,details:last-of-type{margin-top:1.8mm;padding:.2mm 5mm}details p{margin-bottom:3px}#faq h2{padding-top:3mm;margin-bottom:.3em}.foot{border:0;padding-top:1mm}.foot p{font-size:8pt;line-height:1.4}}
+
+/* 화면: 투명 바탕에 흰 로고, 주제 사이 간격 두 배(261223 디렉터). 인쇄본은 색 로고와 기존 간격 */
+@media screen{
+.hero .logo{background:none;padding:0;border-radius:0}.hero .logo svg{width:min(260px,70vw)}.hero .logo svg *{fill:#fff}
+.sec{padding-block:clamp(112px,16vw,208px)}.sec+.sec{padding-top:0}
+.sec h3{margin-top:6.4em}.floor{margin-top:208px}.floor>header h3{margin:0}
+.fac,.fac:last-child,.floor>.who{margin-top:72px}.floor>header{margin-bottom:56px}
+.apply{gap:48px 32px;margin-top:4em}.cards{gap:64px 36px;margin-top:3.2em}
+details,details:last-of-type{margin-top:48px}.week{gap:36px;margin-top:3.2em}
+.pillars{gap:64px 32px;margin:4em 0}}
+@media screen and (max-width:760px){.floor{margin-top:160px}.fac,.fac:last-child,.floor>.who{margin-top:64px}.cards{gap:40px 16px}}
 </style></head><body>
 
 <header class="hero band">
