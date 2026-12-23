@@ -271,6 +271,10 @@ details,details:last-of-type{margin-top:48px}.week{gap:36px;margin-top:3.2em}
 @media(max-width:760px){.fac .nm{grid-template-columns:auto minmax(0,1fr)}}
 @media print{.apply{grid-template-columns:repeat(2,1fr)}.kind.k-med,.kind.k-conv,.kind.k-prog{font-size:8.2pt;padding:.4mm 2.4mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}.fac .nm{grid-template-columns:17mm 1fr}.fac:has(.k-med),.fac:has(.k-conv),.fac:has(.k-prog){border-left-width:1.2mm}.legend{font-size:9pt;margin-top:3mm}}
 .trio.duo{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+/* 프로그램 카드 사진: 덜 잘리게, 미사 사진은 전체가 보이게 (261224) */
+.cards img{aspect-ratio:6/5}.cards img[alt="미사"]{aspect-ratio:10/9;object-fit:contain;background:none}
+@media print{.cards img{aspect-ratio:6/5}.cards img[alt="미사"]{aspect-ratio:10/9}}
 </style></head><body>
 
 <header class="hero band">
