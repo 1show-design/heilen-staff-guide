@@ -296,6 +296,11 @@ details,details:last-of-type{margin-top:48px}.week{gap:36px;margin-top:3.2em}
 .floors a:hover,.floors a:focus-visible{background:#22675f}
 .floors a:active{background:#2f8375}
 .up:active{transform:scale(.94)}}
+/* 포인트 색: 오렌지. 큰 제목 위 줄과 표지 부제에만 쓴다 */
+:root{--point:light-dark(#e07b2c,#f09a52)}
+.sec h2{border-top-color:var(--point)}
+.subname{color:#f5a964}
+@media print{.sec h2{border-top-color:#e07b2c}.subname{color:#c4611a}}
 </style></head><body>
 
 <header class="hero band">
