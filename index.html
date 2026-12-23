@@ -305,6 +305,25 @@ details,details:last-of-type{margin-top:48px}.week{gap:36px;margin-top:3.2em}
 .menu a:hover,.menu a:focus-visible{background:#1d5650;outline-color:var(--point-dark)}
 .menu a:active{background:#246a62;box-shadow:inset 0 0 0 1px #6fb3a3}
 .navcap,.floors{display:none}}
+
+/* 간격 기준 네 단계. 화면의 세로 간격은 여기서만 정한다 (261223)
+   g1 큰 주제와 층 사이 · g2 소제목 앞 · g3 칸과 칸 사이 · g4 제목이나 글 다음에 오는 칸 */
+@media screen{:root{--g1:176px;--g2:128px;--g3:64px;--g4:32px}
+.sec{padding-block:var(--g1)}.sec+.sec{padding-top:0}
+.sec>.wrap>:last-child,.floor>:last-child,.floor>:last-child>:last-child{margin-bottom:0}
+.sec h2{margin-bottom:20px}.sec>.wrap>h3{margin-top:var(--g2);margin-bottom:16px}
+.floor{margin-top:var(--g1)}.legend+.floor{margin-top:var(--g3)}.floor>header{margin-bottom:0}
+.fac,.fac:last-child,.floor>.who,.floor>header+*,.trio+.fac{margin-top:var(--g3)}
+.trio,.wide{margin-bottom:0}.trio+.trio,.wide+p{margin-top:16px}
+.lead{margin-bottom:0}.legend,.scroll,.apply,.pillars,.quote,#mind .say,.apply+p,.sec>.wrap>.cards,#faq .lead+details{margin-top:var(--g4)}
+.pillars,.quote{margin-bottom:0}.lead+p:not(.legend){margin-top:16px}
+.pillars,.cards,.apply{row-gap:var(--g3)}
+details,details:last-of-type{margin-top:var(--g3)}}
+@media screen and (max-width:760px){:root{--g1:128px;--g2:96px;--g3:48px;--g4:28px}}
+/* 인쇄: 시설 칸 사이는 모든 층이 같게 */
+@media print{#detail .floor .fac,#detail .floor .fac:last-child{margin-top:2mm}}
+.legend{gap:10px 22px}.legend .lg{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}.legend .kind{margin-left:0}
+@media screen and (max-width:600px){.stack tr{padding-block:16px}.stack tr:first-child{padding-top:0}.stack td{padding-inline-start:68px}.stack td::before{width:62px;margin-inline-start:-68px}.stack td.fl{padding-inline-start:0}.stack td.fl::before{content:none}}
 </style></head><body>
 
 <header class="hero band">
@@ -447,12 +466,12 @@ details,details:last-of-type{margin-top:48px}.week{gap:36px;margin-top:3.2em}
  <div class="scroll"><table class="stack">
   <thead><tr><th>층</th><th>의료시설</th><th>편의시설</th><th>힐링프로그램 장소</th></tr></thead>
   <tbody>
-   <tr><td class="fl">10층</td><td>VIP실</td><td>스카이라운지 식당 · 기도실 · 힐링프로그램실</td><td>스카이라운지(다도·매듭·뜨개·캘리그래피·천연체험공방) · 힐링프로그램실(명상·주말영화·암기공·미사)</td></tr>
-   <tr><td class="fl">9층<small>외래센터 블룸 BLOOM</small></td><td>면역주사실(주사실1 · 주사실2) · 온열 순환 체어 · 세라젬 척추 온열 의료기기</td><td>소금편백찜질방 · 발 마사지기</td><td></td></tr>
-   <tr><td class="fl">5~9층<small>병실·병동</small></td><td>병실(특실 · 1인실 · 2인실 · 4인실) · 간호사실 5층 · 8층</td><td>전자레인지 5·6·8층 로비 · 공용세탁실 6·7·9층</td><td></td></tr>
-   <tr><td class="fl">3층</td><td>암재활치료실 · 림프관리실 · 진료실 3·4</td><td></td><td>재활치료실(암재활 운동치료·숙면을 돕는 요가·라인댄스)</td></tr>
-   <tr><td class="fl">2층</td><td>온열암치료실 · 원무과 · 상담실 · 진료실 1·2 · 통증치료실 · 임상병리실</td><td>로비 출입문 밖 회복 정원·황토 어싱장 · 골프 퍼팅장 · 휘트니스센터</td><td></td></tr>
-   <tr><td class="fl">1층<small>주차장·주변</small></td><td>안심 픽업 서비스(입원 환자 치료 이동)</td><td>야외 황토 어싱장 · 갤러리 · 주변 산책 · 미술관 관람</td><td>주차장 집합(편백숲 트레킹)</td></tr>
+   <tr><td class="fl">10층</td><td data-l="의료">VIP실</td><td data-l="편의">스카이라운지 식당 · 기도실 · 힐링프로그램실</td><td data-l="프로그램">스카이라운지(다도·매듭·뜨개·캘리그래피·천연체험공방) · 힐링프로그램실(명상·주말영화·암기공·미사)</td></tr>
+   <tr><td class="fl">9층<small>외래센터 블룸 BLOOM</small></td><td data-l="의료">면역주사실(주사실1 · 주사실2) · 온열 순환 체어 · 세라젬 척추 온열 의료기기</td><td data-l="편의">소금편백찜질방 · 발 마사지기</td><td data-l="프로그램"></td></tr>
+   <tr><td class="fl">5~9층<small>병실·병동</small></td><td data-l="의료">병실(특실 · 1인실 · 2인실 · 4인실) · 간호사실 5층 · 8층</td><td data-l="편의">전자레인지 5·6·8층 로비 · 공용세탁실 6·7·9층</td><td data-l="프로그램"></td></tr>
+   <tr><td class="fl">3층</td><td data-l="의료">암재활치료실 · 림프관리실 · 진료실 3·4</td><td data-l="편의"></td><td data-l="프로그램">재활치료실(암재활 운동치료·숙면을 돕는 요가·라인댄스)</td></tr>
+   <tr><td class="fl">2층</td><td data-l="의료">온열암치료실 · 원무과 · 상담실 · 진료실 1·2 · 통증치료실 · 임상병리실</td><td data-l="편의">로비 출입문 밖 회복 정원·황토 어싱장 · 골프 퍼팅장 · 휘트니스센터</td><td data-l="프로그램"></td></tr>
+   <tr><td class="fl">1층<small>주차장·주변</small></td><td data-l="의료">안심 픽업 서비스(입원 환자 치료 이동)</td><td data-l="편의">야외 황토 어싱장 · 갤러리 · 주변 산책 · 미술관 관람</td><td data-l="프로그램">주차장 집합(편백숲 트레킹)</td></tr>
   </tbody></table></div>
 </div></section>
 
@@ -460,7 +479,7 @@ details,details:last-of-type{margin-top:48px}.week{gap:36px;margin-top:3.2em}
  <h2>층별 시설 안내</h2>
  <p class="lead">1층부터 10층까지 걸어 올라가며 둘러보는 순서로 적었습니다. 시설마다 무엇을 하는 곳인지, 환자에게 어떻게 말씀드리면 되는지 함께 적었습니다.</p>
 
- <p class="legend"><span class="kind k-med">의료</span>치료·검사·진료 <span class="kind k-conv">편의</span>쉬고 이용하는 시설 <span class="kind k-prog">프로그램</span>힐링프로그램</p>
+ <p class="legend"><span class="lg"><span class="kind k-med">의료</span>치료·검사·진료</span><span class="lg"><span class="kind k-conv">편의</span>쉬고 이용하는 시설</span><span class="lg"><span class="kind k-prog">프로그램</span>힐링프로그램</span></p>
 
  <article class="floor" id="f1"><header><span class="n">1층</span><h3>주차장·주변</h3></header>
   <div class="fac ph"><figure><img src="img/p02.jpg?ebb654c9" alt="안심 픽업 서비스 차량" loading="lazy"><figcaption>안심 픽업 서비스 차량</figcaption></figure><div class="nm"><span class="kind k-med">의료</span>안심 픽업 서비스<small>입원 환자 치료 이동</small></div><div>
