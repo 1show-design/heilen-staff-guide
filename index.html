@@ -253,6 +253,12 @@ details,details:last-of-type{margin-top:1.8mm;padding:.2mm 5mm}details p{margin-
 details,details:last-of-type{margin-top:48px}.week{gap:36px;margin-top:3.2em}
 .pillars{gap:64px 32px;margin:4em 0}}
 @media screen and (max-width:760px){.floor{margin-top:160px}.fac,.fac:last-child,.floor>.who{margin-top:64px}.cards{gap:40px 16px}}
+
+/* 인쇄: 한 줄씩 다음 쪽으로 밀리지 않게 (261223) */
+@media print{#about h3{margin-top:4mm;padding-top:2.5mm}#about p{margin:1.2mm 0}#about .pillars{margin:2.5mm 0}#about .rules li{padding-top:1.4mm;padding-bottom:1.4mm}
+#prog>.wrap>p{margin:1.5mm 0}#prog .apply{margin-top:3mm;gap:4mm}#prog .apply div{padding:2.5mm 3mm}#prog .apply b{font-size:12.5pt}#prog h3{margin-top:4mm;padding-top:2.5mm}#prog .week{gap:1.8mm;margin-top:2mm}#prog .day{padding-top:1.5mm;padding-bottom:1.5mm}
+#faq details,#faq details:last-of-type{margin-top:1.1mm}#faq .lead{margin:1mm 0 2mm}#faq details p{margin-top:0;margin-bottom:3px}
+#f1 .fac,#f1 .fac:last-child,#f9 .fac{margin-top:1.4mm}}
 </style></head><body>
 
 <header class="hero band">
@@ -356,16 +362,17 @@ details,details:last-of-type{margin-top:48px}.week{gap:36px;margin-top:3.2em}
 
 <section class="band sec" id="about"><div class="wrap">
  <h2>하일렌요양병원</h2>
- <p class="lead">하일렌요양병원은 2023년 10월에 문을 연 암중점 메디컬레지던스입니다. 수술·항암·방사선 치료를 받는 암 환자가 치료를 받는 동안, 그리고 치료가 끝난 후에 이곳에서 지냅니다.</p>
+ <p class="lead">하일렌요양병원은 2023년 10월에 개원한 암중점 메디컬레지던스입니다. 암 환자에게 최적화된 설계로 병원을 구성했습니다. 수술·항암·방사선 치료를 받는 암 환자가 치료를 받는 동안, 그리고 치료가 끝난 후에 이곳에서 지냅니다.</p>
+ <p>병원은 광주의 중심, 도심 한가운데에 있습니다. 광주 어느 구에서 출발하셔도 오시기 쉽고, 병원에서 다른 곳으로 이동하기도 편합니다.</p>
  <h3>메디컬레지던스의 뜻</h3>
  <p>하일렌은 치료받는 병원이자 환자가 먹고 자고 쉬는 집입니다. 그래서 치료만큼 잠자리와 식사, 산책과 프로그램에도 정성을 들입니다.</p>
- <p>환자들은 같이 밥을 먹고 이야기를 나누면서 서로 힘을 얻습니다. 비슷한 치료를 겪고 있어 서로의 마음을 잘 압니다. 직원은 환자들이 편하게 어울릴 수 있게 곁에서 돕습니다.</p>
+ <p>함께 밥을 먹고 이야기 나누면서 서로 힐링을 합니다. 비슷한 치료를 겪고 있어 서로의 마음을 잘 압니다. 직원은 환자들이 편하게 어울릴 수 있게 곁에서 돕습니다.</p>
  <p>퇴원한 후에도 외래 진료나 단기입원으로 다시 오시는 환자가 있습니다. 그래서 한 번 입원하고 마는 사이가 아니라 오래 알고 지낼 사이로 환자를 대합니다.</p>
  <p>직원이 편한 것과 환자가 편한 것이 다를 때는 환자가 편한 쪽을 고릅니다.</p>
  <h3>치료받고, 지내고, 회복하는 곳</h3>
  <div class="pillars">
-  <div><b>치료</b><span>2층 · 3층 · 9층</span>온열암치료실, 통증치료실, 임상병리실, 암재활치료실, 림프관리실, 외래센터 블룸의 면역주사실에서 치료와 검사를 받습니다.</div>
-  <div><b>머무름</b><span>5~9층 · 10층</span>5층부터 9층까지 병실과 간호사실이 있고, 10층 스카이라운지에서 식사하고 쉽니다.</div>
+  <div><b>치료</b><span>2층 · 3층 · 9층</span>온열암치료실, 통증치료실, 임상병리실, 암재활치료실, 림프관리실, 외래센터 블룸(BLOOM)의 면역주사실에서 치료와 검사를 받습니다.</div>
+  <div><b>머무름</b><span>5~9층 · 10층</span>5층부터 9층까지 병실이 있고 10층에 VIP실이 있습니다. 10층 스카이라운지에서 식사하고 쉽니다.</div>
   <div><b>회복</b><span>1층 · 2층 · 3층 · 10층</span>편백숲 트레킹, 암재활 운동치료, 숙면을 돕는 요가, 다도, 명상 같은 힐링프로그램에 참여하고 정원과 어싱장, 산책길을 걷습니다.</div>
  </div>
  <h3>하일렌 직원의 안내 원칙</h3>
@@ -405,8 +412,8 @@ details,details:last-of-type{margin-top:48px}.week{gap:36px;margin-top:3.2em}
  <div class="scroll"><table class="stack">
   <thead><tr><th>층</th><th>의료시설</th><th>편의시설</th><th>힐링프로그램 장소</th></tr></thead>
   <tbody>
-   <tr><td class="fl">10층</td><td></td><td>스카이라운지 식당 · 기도실 · 힐링프로그램실</td><td>스카이라운지(다도·매듭·뜨개·캘리그래피·천연체험공방) · 힐링프로그램실(명상·주말영화·암기공·미사)</td></tr>
-   <tr><td class="fl">9층<small>외래센터 블룸</small></td><td>면역주사실 · 온열 순환 체어 · 세라젬 척추 온열 의료기기</td><td>소금편백찜질방 · 발 마사지기</td><td></td></tr>
+   <tr><td class="fl">10층</td><td>VIP실</td><td>스카이라운지 식당 · 기도실 · 힐링프로그램실</td><td>스카이라운지(다도·매듭·뜨개·캘리그래피·천연체험공방) · 힐링프로그램실(명상·주말영화·암기공·미사)</td></tr>
+   <tr><td class="fl">9층<small>외래센터 블룸 BLOOM</small></td><td>면역주사실(주사실1 · 주사실2) · 온열 순환 체어 · 세라젬 척추 온열 의료기기</td><td>소금편백찜질방 · 발 마사지기</td><td></td></tr>
    <tr><td class="fl">5~9층<small>병실·병동</small></td><td>간호사실 5층 · 8층</td><td>전자레인지 5·6·8층 로비 · 공용세탁실 6·7·9층</td><td></td></tr>
    <tr><td class="fl">3층</td><td>암재활치료실 · 림프관리실 · 진료실 3·5</td><td></td><td>재활치료실(암재활 운동치료·숙면을 돕는 요가·라인댄스)</td></tr>
    <tr><td class="fl">2층</td><td>온열암치료실 · 원무과 · 상담실 · 진료실 1·2 · 통증치료실 · 임상병리실</td><td>로비 출입문 밖 회복 정원·황토 어싱장 · 골프 퍼팅장 · 휘트니스센터</td><td></td></tr>
@@ -429,9 +436,9 @@ details,details:last-of-type{margin-top:48px}.week{gap:36px;margin-top:3.2em}
    <p>평일 아침 1층 주차장에서 출발합니다. 가벼운 코스부터 중급 이상 코스까지 체력에 맞게 고르고, 코스를 마치면 차와 과일 간식으로 쉰 후 병원으로 함께 돌아옵니다.</p>
    <p class="say">“평일 오전 8시 50분까지 편한 복장으로 1층 주차장으로 내려오시면 됩니다.”</p></div></div>
   <div class="fac ph"><figure><img src="img/p04.jpg" alt="위에서 본 황토 어싱장" loading="lazy"><figcaption>위에서 본 황토 어싱장</figcaption></figure><div class="nm"><span class="kind k-conv">편의</span>야외 황토 어싱장<small>맨발 걷기</small></div><div>
-   <p>맨발로 걷는 야외 황토 길입니다.</p></div></div>
+   <p>맨발로 걷는 야외 황토 길입니다. 시간 제한 없이 자유롭게 이용하실 수 있습니다.</p></div></div>
   <div class="fac ph"><figure><img src="img/p05.jpg" alt="1층 갤러리" loading="lazy"><figcaption>1층 갤러리</figcaption></figure><div class="nm"><span class="kind k-conv">편의</span>갤러리<small>미팅룸</small></div><div>
-   <p>미팅룸으로 쓰는 갤러리입니다.</p></div></div>
+   <p>미팅룸으로 쓰는 갤러리입니다. 예약 없이 사용합니다.</p></div></div>
   <div class="fac"><div class="nm"><span class="kind k-conv">편의</span>주변 산책 · 미술관 관람</div><div>
    <p>병원 가까이에 상록공원과 상록도서관이 있고, 광주시립미술관과 하정웅미술관이 있습니다.</p>
    <p class="say">“상록공원과 상록도서관이 가까이 있고, 광주시립미술관과 하정웅미술관도 다녀오실 수 있습니다.”</p></div></div>
@@ -444,70 +451,75 @@ details,details:last-of-type{margin-top:48px}.week{gap:36px;margin-top:3.2em}
    <p class="say">“온열 치료와 고압산소치료는 2층 온열암치료실에서 받으십니다. 치료 일정은 2층 상담실에서 안내해 드립니다.”</p></div></div>
   <div class="fac ph"><figure><img src="img/p09.jpg" alt="2층 원무과" loading="lazy"><figcaption>2층 원무과</figcaption></figure><div class="nm"><span class="kind k-med">의료</span>원무과<small>접수·수납</small></div><div>
    <p>접수와 수납을 하는 곳입니다.</p><p class="say">“접수와 수납은 2층 원무과에서 도와드립니다.”</p></div></div>
-  <div class="fac ph"><figure><img src="img/p10.jpg" alt="2층 상담실" loading="lazy"><figcaption>2층 상담실</figcaption></figure><div class="nm"><span class="kind k-med">의료</span>상담실<small>치료 일정 상담</small></div><div>
+  <div class="fac"><div class="nm"><span class="kind k-med">의료</span>상담실<small>치료 일정 상담</small></div><div>
    <p>환자의 치료 일정을 정하고 안내합니다. 환자가 치료 일정을 물어보시면 상담실로 안내합니다.</p>
    <p class="say">“치료 일정은 2층 상담실에서 안내해 드립니다.”</p></div></div>
   <div class="fac"><div class="nm"><span class="kind k-med">의료</span>진료실 1·2</div><div><p>원장님 진료실입니다.</p></div></div>
   <div class="fac"><div class="nm"><span class="kind k-med">의료</span>통증치료실<small>자율신경·통증 주사</small></div><div>
-   <p>자율신경 주사와 통증 주사 치료를 합니다.</p></div></div>
-  <div class="fac ph"><figure><img src="img/p11.jpg" alt="2층 임상병리실" loading="lazy"><figcaption>2층 임상병리실</figcaption></figure><div class="nm"><span class="kind k-med">의료</span>임상병리실<small>혈액 · 심전도 · 자율신경검사 · 인바디 · 엑스레이</small></div><div>
+   <p>진료실1의 김성훈 수석병원장님이 자율신경 주사와 통증 주사 치료를 하는 공간입니다. 초음파 장비로 다른 검사도 함께 진행합니다.</p></div></div>
+  <div class="fac ph"><figure><img src="img/p10.jpg" alt="2층 임상병리실" loading="lazy"><figcaption>2층 임상병리실</figcaption></figure><div class="nm"><span class="kind k-med">의료</span>임상병리실<small>혈액 · 심전도 · 자율신경검사 · 인바디 · 엑스레이</small></div><div>
    <p>혈액검사, 심전도, 자율신경검사, 인바디, 엑스레이를 모두 이곳에서 합니다. 엑스레이를 찍는 방사선실은 임상병리실 안에 있고, 인바디 기계는 임상병리실에만 있습니다.</p>
    <p class="say">“검사와 인바디, 엑스레이는 모두 2층 임상병리실에서 받으십니다.”</p></div></div>
-  <div class="fac ph"><figure><img src="img/p12.jpg" alt="2층 회복 정원" loading="lazy"><figcaption>2층 회복 정원</figcaption></figure><div class="nm"><span class="kind k-conv">편의</span>로비 출입문 밖<small>회복 정원 · 황토 어싱장 · 골프 퍼팅장</small></div><div>
+  <div class="fac ph"><figure><img src="img/p11.jpg" alt="2층 회복 정원" loading="lazy"><figcaption>2층 회복 정원</figcaption></figure><div class="nm"><span class="kind k-conv">편의</span>로비 출입문 밖<small>회복 정원 · 황토 어싱장 · 골프 퍼팅장</small></div><div>
    <p>2층 로비 출입문으로 나가면 회복 정원과 황토 어싱장, 골프 퍼팅장이 나옵니다.</p>
    <p class="say">“2층 로비 출입문으로 나가시면 회복 정원과 황토 어싱장, 골프 퍼팅장이 있습니다.”</p></div></div>
   <div class="fac"><div class="nm"><span class="kind k-conv">편의</span>휘트니스센터<small>운동 · 탁구 · 족욕</small></div><div>
-   <p>운동 기구와 탁구대, 족욕 시설이 있습니다.</p></div></div>
+   <p>운동 기구와 탁구대, 족욕 시설이 있습니다. 오전 6시부터 오후 9시까지 이용하실 수 있습니다.</p></div></div>
  </article>
 
  <article class="floor" id="f3"><header><span class="n">3층</span><h3>암재활치료실</h3></header>
-  <div class="fac ph"><figure><img src="img/p13.jpg" alt="3층 암재활치료실" loading="lazy"><figcaption>3층 암재활치료실</figcaption></figure><div class="nm"><span class="kind k-med">의료</span>암재활치료실<small>재활 · 통증 · 림프 · 레이저</small></div><div>
+  <div class="fac ph"><figure><img src="img/p12.jpg" alt="3층 재활치료실" loading="lazy"><figcaption>3층 재활치료실</figcaption></figure><div class="nm"><span class="kind k-med">의료</span>암재활치료실<small>재활 · 통증 · 림프 · 레이저</small></div><div>
    <p>재활치료, 통증 치료, 림프 치료, 레이저 치료를 합니다.</p>
    <p class="say">“재활치료와 림프 치료는 3층 암재활치료실에서 받으십니다.”</p></div></div>
-  <div class="fac ph"><figure><img src="img/p14.jpg" alt="3층 림프관리실" loading="lazy"><figcaption>3층 림프관리실</figcaption></figure><div class="nm"><span class="kind k-med">의료</span>림프관리실<small>부종·피부 관리</small></div><div>
+  <div class="fac ph"><figure><img src="img/p13.jpg" alt="3층 림프관리실" loading="lazy"><figcaption>3층 림프관리실</figcaption></figure><div class="nm"><span class="kind k-med">의료</span>림프관리실<small>부종·피부 관리</small></div><div>
    <p>부종과 피부를 관리합니다.</p></div></div>
   <div class="fac"><div class="nm"><span class="kind k-med">의료</span>진료실 3·5</div><div><p>원장님 진료실입니다.</p></div></div>
-  <div class="fac ph"><figure><img src="img/p15.jpg" alt="3층 재활치료실에서 열리는 숙면을 돕는 요가" loading="lazy"><figcaption>숙면을 돕는 요가</figcaption></figure><div class="nm"><span class="kind k-prog">프로그램</span>재활치료실 프로그램</div><div>
+  <div class="fac ph"><figure><img src="img/p14.jpg" alt="3층 재활치료실에서 열리는 숙면을 돕는 요가" loading="lazy"><figcaption>숙면을 돕는 요가</figcaption></figure><div class="nm"><span class="kind k-prog">프로그램</span>재활치료실 프로그램</div><div>
    <p>암재활 운동치료(수·금 오후 2:30), 숙면을 돕는 요가(화·목 저녁 6:40), 라인댄스(월 저녁 6:30)가 열립니다.</p></div></div>
  </article>
 
  <article class="floor" id="f5"><header><span class="n">5~9층</span><h3>병실·병동</h3></header>
-  <div class="trio"><figure><img src="img/p16.jpg" alt="1인실" loading="lazy"><figcaption>1인실</figcaption></figure><figure><img src="img/p17.jpg" alt="2인실" loading="lazy"><figcaption>2인실</figcaption></figure><figure><img src="img/p18.jpg" alt="4인실" loading="lazy"><figcaption>4인실</figcaption></figure></div>
-  <div class="fac ph"><figure><img src="img/p19.jpg" alt="병동 간호사실" loading="lazy"><figcaption>병동 간호사실</figcaption></figure><div class="nm"><span class="kind k-med">의료</span>간호사실<small>5층 · 8층</small></div><div>
+  <div class="trio"><figure><img src="img/p15.jpg" alt="1인실" loading="lazy"><figcaption>1인실</figcaption></figure><figure><img src="img/p16.jpg" alt="2인실" loading="lazy"><figcaption>2인실</figcaption></figure><figure><img src="img/p17.jpg" alt="4인실" loading="lazy"><figcaption>4인실</figcaption></figure></div>
+  <div class="fac ph"><figure><img src="img/p18.jpg" alt="병동 간호사실" loading="lazy"><figcaption>병동 간호사실</figcaption></figure><div class="nm"><span class="kind k-med">의료</span>간호사실<small>5층 · 8층</small></div><div>
    <p>병동 간호사실은 5층과 8층에 있습니다.</p></div></div>
   <div class="fac"><div class="nm"><span class="kind k-conv">편의</span>전자레인지<small>5·6·8층 로비</small></div><div>
    <p>5층, 6층, 8층 로비에 있고 10층 스카이라운지에도 있습니다.</p>
    <p class="say">“전자레인지는 5층, 6층, 8층 로비와 10층 스카이라운지에 있습니다.”</p></div></div>
   <div class="fac"><div class="nm"><span class="kind k-conv">편의</span>공용세탁실<small>6·7·9층</small></div><div>
-   <p>6층, 7층, 9층에 있습니다.</p>
-   <p class="say">“공용세탁실은 6층, 7층, 9층에 있습니다.”</p></div></div>
+   <p>6층, 7층, 9층에 있습니다. 오전 7시부터 오후 9시까지 이용하실 수 있고, 세제는 환자가 준비합니다.</p>
+   <p class="say">“공용세탁실은 6층, 7층, 9층에 있고 오전 7시부터 오후 9시까지 쓰실 수 있습니다. 세제는 준비해 오시면 됩니다.”</p></div></div>
  </article>
 
- <article class="floor" id="f9"><header><span class="n">9층</span><h3>외래센터 블룸</h3><span class="kind">입원 환자도 이용 가능</span></header>
-  <div class="wide"><figure><img src="img/p20.jpg" alt="9층 외래센터 블룸 라운지" loading="lazy"><figcaption>9층 외래센터 블룸 라운지</figcaption></figure></div>
-  <p>블룸은 하일렌의 외래센터입니다. 퇴원한 환자가 외래 진료로 다시 오시면 이곳에서 치료받고 쉬었다 가십니다. 입원 환자도 함께 이용하고, 10층에서 식사한 후 계단으로 내려오시는 환자도 많습니다.</p>
+ <article class="floor" id="f9"><header><span class="n">9층</span><h3>외래센터 블룸 <span lang="en">BLOOM</span></h3><span class="kind">입원 환자도 이용 가능</span></header>
+  <div class="wide"><figure><img src="img/p19.jpg" alt="9층 외래센터 블룸 라운지" loading="lazy"><figcaption>9층 외래센터 블룸 라운지</figcaption></figure></div>
+  <p>블룸(BLOOM)은 「다시 피어나다」라는 뜻입니다. 치료를 견디느라 움츠러든 몸과 마음이 다시 피어나는 시기를 함께하겠다는 마음을 담았습니다.</p>
+  <p>블룸은 하일렌의 외래센터이고, 오전 7시부터 오후 9시까지 운영합니다. 9층에는 블룸과 병실이 함께 있습니다. 퇴원한 환자가 외래 진료로 다시 오시면 이곳에서 치료받고 쉬었다 가십니다. 입원 환자도 함께 이용하고, 10층에서 식사한 후 계단으로 내려오시는 환자도 많습니다.</p>
   <p>다시 오신 환자에게는 그동안 어떻게 지내셨는지 먼저 묻습니다. 3층 치료실과 9층을 오가셔야 할 때는 다음에 어디로 가시면 되는지 미리 알려 드립니다.</p>
-  <div class="fac ph"><figure><img src="img/p21.jpg" alt="9층 면역주사실" loading="lazy"><figcaption>9층 면역주사실</figcaption></figure><div class="nm"><span class="kind k-med">의료</span>면역주사실</div><div>
-   <p>면역 치료를 받는 곳입니다. 외래 환자와 입원 환자가 함께 이용합니다.</p></div></div>
+  <div class="fac ph"><figure><img src="img/p20.jpg" alt="9층 면역주사실" loading="lazy"><figcaption>9층 면역주사실</figcaption></figure><div class="nm"><span class="kind k-med">의료</span>면역주사실<small>주사실1 · 주사실2</small></div><div>
+   <p>면역 치료를 받는 곳입니다. 외래 환자와 입원 환자가 함께 이용합니다.</p>
+   <p>주사실1에서는 리클라이너 의자에 편하게 앉아 주사를 맞습니다. 주사실2에서는 침대처럼 누워서 주사를 맞습니다.</p></div></div>
   <div class="fac"><div class="nm"><span class="kind k-med">의료</span>온열 순환 체어</div><div>
-   <p>면역주사실에 있습니다.</p></div></div>
+   <p>주사실1에 있습니다. 주사를 맞지 않을 때도 이용하실 수 있습니다.</p></div></div>
   <div class="fac"><div class="nm"><span class="kind k-med">의료</span>세라젬 척추 온열 의료기기</div><div>
-   <p>9층 블룸에 있는 척추 온열 의료기기입니다.</p>
+   <p>주사실2에 있습니다. 누워서 이용하는 의료기기이고, 주사를 맞지 않을 때도 이용하실 수 있습니다.</p>
+   <p>외래 환자는 자유롭게 이용합니다. 입원 환자는 현장에 있는 예약판에 예약한 후 이용합니다.</p>
    <p class="note">「척추 온열 의료기기」라는 이름으로만 안내합니다. 기기에 적힌 효능이나 판매 자료에 나온 효과는 말하지 않습니다.</p></div></div>
-  <div class="fac ph"><figure><img src="img/p22.jpg" alt="9층 소금편백찜질방" loading="lazy"><figcaption>9층 소금편백찜질방</figcaption></figure><div class="nm"><span class="kind k-conv">편의</span>소금편백찜질방 · 발 마사지기</div><div>
-   <p>블룸에 있습니다. 입원 환자도 이용하실 수 있습니다.</p>
-   <p class="say">“9층 외래센터 블룸에 소금편백찜질방과 발 마사지기가 있고, 입원 중에도 이용하실 수 있습니다.”</p></div></div>
+  <div class="fac ph"><figure><img src="img/p21.jpg" alt="9층 소금편백찜질방" loading="lazy"><figcaption>9층 소금편백찜질방</figcaption></figure><div class="nm"><span class="kind k-conv">편의</span>소금편백찜질방 · 발 마사지기</div><div>
+   <p>블룸에 있습니다. 외래 환자는 자유롭게 이용합니다. 입원 환자는 현장에 있는 예약판에 예약한 후 이용합니다.</p>
+   <p class="say">“9층 외래센터 블룸에 소금편백찜질방과 발 마사지기가 있습니다. 입원 중에는 현장 예약판에 예약하고 이용하시면 됩니다.”</p></div></div>
  </article>
 
- <article class="floor" id="f10"><header><span class="n">10층</span><h3>스카이라운지 · 기도실 · 힐링프로그램실</h3></header>
-  <div class="fac ph"><figure><img src="img/p23.jpg" alt="10층 스카이라운지" loading="lazy"><figcaption>10층 스카이라운지</figcaption></figure><div class="nm"><span class="kind k-conv">편의</span>스카이라운지 식당<small>사과식초 · 미네랄 소금 · 올리브 오일</small></div><div>
+ <article class="floor" id="f10"><header><span class="n">10층</span><h3>VIP실 · 스카이라운지 · 기도실 · 힐링프로그램실</h3></header>
+  <div class="fac"><div class="nm"><span class="kind k-med">의료</span>VIP실</div><div><p>10층에 있는 병실이고, 병동이 담당합니다.</p></div></div>
+  <div class="fac ph"><figure><img src="img/p22.jpg" alt="10층 스카이라운지" loading="lazy"><figcaption>10층 스카이라운지</figcaption></figure><div class="nm"><span class="kind k-conv">편의</span>스카이라운지 식당<small>사과식초 · 미네랄 소금 · 올리브 오일</small></div><div>
    <p>환자가 식사하는 식당입니다. 식탁에는 사과식초, 미네랄 소금, 올리브 오일이 있습니다. 커피와 차, 냉장고, 스텐 찜기, 전자레인지, 토스트기를 자유롭게 쓰실 수 있습니다. 고구마·감자·계란을 찌거나 삶아 드리는 간식은 「찜냄비 간식」이라고 부릅니다.</p>
    <p>입원 중 식사는 주치의가 환자 상태에 맞춰 처방하고, 영양실에서 영양사 3명이 식단을 짜서 준비합니다. 입맛이 없거나 음식이 맞지 않는다고 하시면 그냥 넘기지 않고 주치의와 영양실에 전합니다.</p>
-   <p>식사를 드릴 때는 서두르지 않습니다. 상을 깨끗이 닦은 후 자리로 안내합니다.</p>
+   <p>식사를 드릴 때는 서두르지 않습니다. 상을 깨끗이 닦은 후 자리로 안내합니다. </p>
+   <p>식사 시간은 아침 7시 30분, 점심 12시, 저녁 5시 30분입니다.</p>
    <p class="say">“10층 스카이라운지에 커피와 차, 냉장고, 전자레인지, 토스트기가 있으니 편하게 쓰시면 됩니다.”</p></div></div>
-  <div class="fac ph"><figure><img src="img/p24.jpg" alt="10층 기도실" loading="lazy"><figcaption>10층 기도실</figcaption></figure><div class="nm"><span class="kind k-conv">편의</span>기도실<small>개인 명상·기도</small></div><div>
-   <p>혼자 명상하거나 기도하는 방입니다.</p></div></div>
-  <div class="fac ph"><figure><img src="img/p25.jpg" alt="10층 힐링프로그램실" loading="lazy"><figcaption>10층 힐링프로그램실</figcaption></figure><div class="nm"><span class="kind k-prog">프로그램</span>힐링프로그램실<small>명상 · 주말영화 · 강의 · 미사</small></div><div>
+  <div class="fac ph"><figure><img src="img/p23.jpg" alt="10층 기도실" loading="lazy"><figcaption>10층 기도실</figcaption></figure><div class="nm"><span class="kind k-conv">편의</span>기도실<small>개인 명상·기도</small></div><div>
+   <p>혼자 명상하거나 기도하는 방입니다. 시간 제한 없이 자유롭게 이용하실 수 있습니다.</p></div></div>
+  <div class="fac ph"><figure><img src="img/p24.jpg" alt="10층 힐링프로그램실" loading="lazy"><figcaption>10층 힐링프로그램실</figcaption></figure><div class="nm"><span class="kind k-prog">프로그램</span>힐링프로그램실<small>명상 · 주말영화 · 강의 · 미사</small></div><div>
    <p>명상, 주말영화, 암기공·치료 안내 강의, 미사가 열립니다.</p></div></div>
   <div class="fac"><div class="nm"><span class="kind k-prog">프로그램</span>스카이라운지 프로그램</div><div>
    <p>다도(목 오후 1:30), 매듭·뜨개(화 오후 1:30, 주마다 번갈아), 캘리그래피(금 저녁 6:30), 천연체험공방(월 1~2회 오후 1:30)이 열립니다.</p></div></div>
@@ -520,9 +532,10 @@ details,details:last-of-type{margin-top:48px}.week{gap:36px;margin-top:3.2em}
  <p>힐링프로그램은 한 번 하고 끝나는 행사가 아니라 병원에서 보내는 하루의 일부입니다. 꼭 참여하셔야 하는 것은 아닙니다. 그날 몸 상태에 맞춰 고르시도록 안내합니다.</p>
  <div class="apply">
   <div><b>카카오채널</b>카카오톡에서 「하일렌요양병원」을 검색해 문의하고 신청합니다.</div>
-  <div><b>월별 일정표</b>날짜별 일정과 강의 주제는 그달 일정표에 있습니다.</div>
+  <div><b>프로그램 &amp; 치료스케줄</b>날짜별 일정과 강의 주제가 적힌 월별 일정표입니다. 병동 간호사실에서 드리고, 엘리베이터 안과 카카오채널에서도 보실 수 있습니다.</div>
   <div><b>오전 8:50</b>편백숲 트레킹은 평일 아침 1층 주차장에 모입니다.</div>
  </div>
+ <p>상담실에서는 환자와 치료 스케줄을 상담하고, 그 내용을 「프로그램 &amp; 치료스케줄」에 적어 환자마다 드립니다. 프로그램 참여 여부는 매일 카카오채널 개별 공지로 여쭤봅니다. 입원 환자와 외래 환자 모두 똑같이 안내합니다.</p>
  <h3>한 주 일정</h3>
  <div class="week">
   <div class="day"><h4>월</h4><p>라인댄스<span>저녁 6:30 · 3층</span></p></div>
@@ -538,17 +551,17 @@ details,details:last-of-type{margin-top:48px}.week{gap:36px;margin-top:3.2em}
  <h3>프로그램 소개</h3>
  <div class="cards">
   <div><img src="img/p03.jpg" alt="편백숲 트레킹" loading="lazy"><h4>편백숲 트레킹</h4><p class="t">평일 오전 8:50 집합</p><p class="p">1층 주차장</p><p class="d">체력에 맞는 코스를 고르고, 마치면 차와 과일 간식으로 쉰 후 함께 돌아옵니다.</p></div>
-  <div><img src="img/p13.jpg" alt="암재활 운동치료가 열리는 3층 암재활치료실" loading="lazy"><h4>암재활 운동치료</h4><p class="t">수·금 오후 2:30</p><p class="p">3층 재활치료실 (사진은 수업 장소)</p><p class="d">자세 교정, 근력·균형 강화, 굳은 관절 스트레칭을 함께합니다. 수술 부위와 시기에 맞춰 운동 범위를 정합니다.</p></div>
-  <div><img src="img/p26.jpg" alt="숙면을 돕는 요가 수업" loading="lazy"><h4>숙면을 돕는 요가</h4><p class="t">화·목 저녁 6:40</p><p class="p">3층 재활치료실</p><p class="d">천천히 움직이고 깊게 숨 쉬며 하루 동안 쌓인 긴장을 풉니다.</p></div>
-  <div><img src="img/p13.jpg" alt="라인댄스가 열리는 3층 암재활치료실" loading="lazy"><h4>라인댄스</h4><p class="t">월 저녁 6:30</p><p class="p">3층 재활치료실 (사진은 수업 장소)</p><p class="d">음악에 맞춰 발걸음을 이어 가는 유산소 운동입니다.</p></div>
-  <div><img src="img/p27.jpg" alt="다도" loading="lazy"><h4>다도</h4><p class="t">목 오후 1:30</p><p class="p">10층 스카이라운지</p><p class="d">차선생과 함께 차(茶)를 우리고 색과 향, 맛을 음미하며 이야기를 나눕니다.</p></div>
-  <div><img src="img/p28.jpg" alt="매듭·뜨개" loading="lazy"><h4>매듭·뜨개</h4><p class="t">화 오후 1:30</p><p class="p">10층 스카이라운지</p><p class="d">매듭공예와 뜨개공방이 주마다 번갈아 열립니다.</p></div>
-  <div><img src="img/p29.jpg" alt="캘리그래피" loading="lazy"><h4>캘리그래피</h4><p class="t">금 저녁 6:30</p><p class="p">10층 스카이라운지</p><p class="d">따뜻한 글귀를 붓으로 씁니다.</p></div>
-  <div><img src="img/p30.jpg" alt="천연체험공방" loading="lazy"><h4>천연체험공방</h4><p class="t">월 1~2회 오후 1:30</p><p class="p">10층 스카이라운지</p><p class="d">화장품과 생활용품을 천연 재료로 직접 만듭니다.</p></div>
-  <div><img src="img/p31.jpg" alt="명상" loading="lazy"><h4>명상</h4><p class="t">수 저녁 6:30</p><p class="p">10층 힐링프로그램실</p><p class="d">바디스캔 명상으로 하루를 마무리합니다.</p></div>
-  <div><img src="img/p32.jpg" alt="주말영화" loading="lazy"><h4>주말영화</h4><p class="t">토·일 오후 1:00</p><p class="p">10층 힐링프로그램실</p><p class="d">간식과 함께 주말 오후에 영화를 봅니다.</p></div>
-  <div><img src="img/p33.jpg" alt="암기공·치료 안내" loading="lazy"><h4>암기공·치료 안내</h4><p class="t">월 1~2회</p><p class="p">10층 힐링프로그램실</p><p class="d">「암을 이기는 공부」입니다. 의료진이 주제별로 강의하고, 하일렌 치료 설명회도 엽니다.</p></div>
-  <div><img src="img/p34.jpg" alt="미사" loading="lazy"><h4>미사</h4><p class="t">둘째 주 수 오후 2:00</p><p class="p">10층 힐링프로그램실</p><p class="d">신부님이 오셔서 원내에서 드리는 미사입니다. 원하시는 분은 누구나 참여합니다.</p></div>
+  <div><img src="img/p12.jpg" alt="암재활 운동치료가 열리는 3층 재활치료실" loading="lazy"><h4>암재활 운동치료</h4><p class="t">수·금 오후 2:30</p><p class="p">3층 재활치료실 (사진은 수업 장소)</p><p class="d">자세 교정, 근력·균형 강화, 굳은 관절 스트레칭을 함께합니다. 수술 부위와 시기에 맞춰 운동 범위를 정합니다.</p></div>
+  <div><img src="img/p25.jpg" alt="숙면을 돕는 요가 수업" loading="lazy"><h4>숙면을 돕는 요가</h4><p class="t">화·목 저녁 6:40</p><p class="p">3층 재활치료실</p><p class="d">천천히 움직이고 깊게 숨 쉬며 하루 동안 쌓인 긴장을 풉니다.</p></div>
+  <div><img src="img/p12.jpg" alt="라인댄스가 열리는 3층 재활치료실" loading="lazy"><h4>라인댄스</h4><p class="t">월 저녁 6:30</p><p class="p">3층 재활치료실 (사진은 수업 장소)</p><p class="d">음악에 맞춰 발걸음을 이어 가는 유산소 운동입니다.</p></div>
+  <div><img src="img/p26.jpg" alt="다도" loading="lazy"><h4>다도</h4><p class="t">목 오후 1:30</p><p class="p">10층 스카이라운지</p><p class="d">차선생과 함께 차(茶)를 우리고 색과 향, 맛을 음미하며 이야기를 나눕니다.</p></div>
+  <div><img src="img/p27.jpg" alt="매듭·뜨개" loading="lazy"><h4>매듭·뜨개</h4><p class="t">화 오후 1:30</p><p class="p">10층 스카이라운지</p><p class="d">매듭공예와 뜨개공방이 주마다 번갈아 열립니다.</p></div>
+  <div><img src="img/p28.jpg" alt="캘리그래피" loading="lazy"><h4>캘리그래피</h4><p class="t">금 저녁 6:30</p><p class="p">10층 스카이라운지</p><p class="d">따뜻한 글귀를 붓으로 씁니다.</p></div>
+  <div><img src="img/p29.jpg" alt="천연체험공방" loading="lazy"><h4>천연체험공방</h4><p class="t">월 1~2회 오후 1:30</p><p class="p">10층 스카이라운지</p><p class="d">화장품과 생활용품을 천연 재료로 직접 만듭니다.</p></div>
+  <div><img src="img/p30.jpg" alt="명상" loading="lazy"><h4>명상</h4><p class="t">수 저녁 6:30</p><p class="p">10층 힐링프로그램실</p><p class="d">바디스캔 명상으로 하루를 마무리합니다. 김성훈 수석병원장님이 직접 진행합니다.</p></div>
+  <div><img src="img/p31.jpg" alt="주말영화" loading="lazy"><h4>주말영화</h4><p class="t">토·일 오후 1:00</p><p class="p">10층 힐링프로그램실</p><p class="d">간식과 함께 주말 오후에 영화를 봅니다.</p></div>
+  <div><img src="img/p32.jpg" alt="암기공·치료 안내" loading="lazy"><h4>암기공·치료 안내</h4><p class="t">월 1~2회</p><p class="p">10층 힐링프로그램실</p><p class="d">「암을 이기는 공부」입니다. 의료진이 주제별로 강의하고, 하일렌 치료 설명회도 엽니다.</p></div>
+  <div><img src="img/p33.jpg" alt="미사" loading="lazy"><h4>미사</h4><p class="t">둘째 주 수 오후 2:00</p><p class="p">10층 힐링프로그램실</p><p class="d">신부님이 오셔서 원내에서 드리는 미사입니다. 원하시는 분은 누구나 참여합니다.</p></div>
  </div>
 </div></section>
 
@@ -558,11 +571,13 @@ details,details:last-of-type{margin-top:48px}.week{gap:36px;margin-top:3.2em}
  <details open><summary>프로그램은 어떻게 신청하나요?</summary><p>카카오톡에서 「하일렌요양병원」 카카오채널을 찾아 문의하고 신청하시면 됩니다. 일정은 바뀔 수 있어 그달 일정표를 함께 안내합니다.</p></details>
  <details open><summary>치료 일정은 누구에게 물어보나요?</summary><p>2층 상담실에서 안내해 드립니다.</p></details>
  <details open><summary>검사는 어디서 받나요?</summary><p>혈액검사, 심전도, 자율신경검사, 인바디, 엑스레이 모두 2층 임상병리실에서 받습니다.</p></details>
- <details open><summary>입원 환자도 9층 블룸을 쓸 수 있나요?</summary><p>네, 이용하실 수 있습니다. 면역주사실, 온열 순환 체어, 세라젬 척추 온열 의료기기, 소금편백찜질방, 발 마사지기 모두 입원 중에도 쓰실 수 있습니다.</p></details>
+ <details open><summary>입원 환자도 9층 블룸을 쓸 수 있나요?</summary><p>네, 이용하실 수 있습니다. 면역주사실, 온열 순환 체어, 세라젬 척추 온열 의료기기, 소금편백찜질방, 발 마사지기 모두 입원 중에도 쓰실 수 있습니다. 세라젬 기기와 소금편백찜질방, 발 마사지기는 현장 예약판에 예약하고 이용합니다.</p></details>
+ <details open><summary>식사 시간은 언제인가요?</summary><p>아침은 7시 30분, 점심은 12시, 저녁은 5시 30분입니다. 10층 스카이라운지에서 드십니다.</p></details>
  <details open><summary>전자레인지와 세탁실은 어디 있나요?</summary><p>전자레인지는 5층, 6층, 8층 로비와 10층 스카이라운지에 있습니다. 공용세탁실은 6층, 7층, 9층에 있습니다.</p></details>
  <details open><summary>수술병원에 치료받으러 갈 때 차가 있나요?</summary><p>입원 중 수술병원에 치료받으러 다녀오실 때 안심 픽업 서비스를 이용하실 수 있습니다. 입원 중에는 병동 간호사실에서, 처음 입원하실 때는 2층 상담실에서 신청하시면 됩니다.</p></details>
  <details open><summary>세라젬 기기는 어디에 좋은가요?</summary><p>직원은 「척추 온열 의료기기」라고만 안내하고 효과를 말하지 않습니다. 치료가 궁금하시면 진료실이나 상담실로 안내합니다.</p></details>
  <details open><summary>트레킹은 무엇을 준비하나요?</summary><p>편한 복장으로 평일 오전 8시 50분까지 1층 주차장에 오시면 됩니다. 체력에 맞게 코스를 고르실 수 있습니다.</p></details>
+ <details open><summary>외래 환자도 힐링프로그램에 참여할 수 있나요?</summary><p>네, 참여하실 수 있습니다. 매일 카카오채널 개별 공지로 참여 여부를 여쭤보고, 입원 환자와 똑같이 안내합니다.</p></details>
 </div></section>
 
 <footer class="band foot"><div class="wrap">
