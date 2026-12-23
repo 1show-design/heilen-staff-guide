@@ -287,6 +287,15 @@ details,details:last-of-type{margin-top:48px}.week{gap:36px;margin-top:3.2em}
 #f5 .duo img{aspect-ratio:2.5/1}#f5 .trio:not(.duo) img{aspect-ratio:1.9/1}#f9 .wide img{aspect-ratio:5.5/1}
 #detail #f5 .fac,#detail #f9 .fac,#detail #f10 .fac{margin-top:2mm;padding-top:2.4mm;padding-bottom:2.4mm}
 #f9 .fac p+p,#f10 .fac p+p{margin-top:.4em}#f9 .fac .say,#f10 .fac .say,#f5 .fac .say{margin-top:2mm;padding:1.8mm 3.5mm}}
+/* 화면: 목차와 층 칸이 휴대폰에서도 단추로 보이게 */
+@media screen{.menu a{justify-content:space-between;gap:10px;background:#dff2ec;color:#0f3f3a;font-weight:400;box-shadow:0 3px 0 #6fb3a3}
+.menu a::after{content:"";flex:none;width:9px;height:9px;margin-right:3px;border-right:1.6px solid #17705f;border-bottom:1.6px solid #17705f;transform:rotate(-45deg)}
+.menu a:hover,.menu a:focus-visible{background:#fff}
+.menu a:active{background:#bfe3d8;box-shadow:none;transform:translateY(3px)}
+.floors a{background:#17524d;border-color:#7fc4b4}
+.floors a:hover,.floors a:focus-visible{background:#22675f}
+.floors a:active{background:#2f8375}
+.up:active{transform:scale(.94)}}
 </style></head><body>
 
 <header class="hero band">
@@ -386,7 +395,7 @@ details,details:last-of-type{margin-top:48px}.week{gap:36px;margin-top:3.2em}
  </div>
 </header>
 
-<a class="up" href="#menu">메뉴</a>
+<a class="up" href="#menu" aria-label="위로 올라가 목차 보기"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg></a>
 
 <section class="band sec" id="about"><div class="wrap">
  <h2>하일렌요양병원</h2>
